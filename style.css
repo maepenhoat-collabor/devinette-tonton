@@ -1,0 +1,119 @@
+body {
+  background-color: #cfe5ff;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 40px;
+  color: #003366;
+}
+
+/* Conteneur principal */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Bloc gauche : devinette */
+.enigme-box {
+  background-color: #f7faff;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  flex: 2;
+  text-align: left;
+  color: #00264d;
+}
+
+.enigme-box h1 {
+  text-align: center;
+  color: #004c99;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.texte-enigme p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.photo-enigme {
+  display: block;
+  margin: 20px auto;
+  width: 150px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+.code-vide p {
+  text-align: center;
+  color: #004c99;
+  letter-spacing: 3px;
+  font-family: monospace;
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+/* Bloc droit : code + vidéo */
+.bloc-code {
+  background-color: #e6f0ff;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  flex: 1;
+  text-align: center;
+}
+
+.bloc-code h2 {
+  color: #003366;
+  font-weight: 600;
+}
+
+.bloc-code input {
+  width: 80%;
+  padding: 10px;
+  border: 2px solid #80bfff;
+  border-radius: 12px;
+  margin: 15px 0;
+  font-size: 16px;
+  text-align: center;
+}
+
+.bloc-code button {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.bloc-code button:hover {
+  background-color: #004c99;
+  transform: scale(1.05);
+}
+
+/* Encadré vidéo visible dès le départ */
+#player {
+  margin-top: 20px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  padding: 10px;
+}
+
+iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 15px;
+  border: none;
+}
+
+#msg {
+  color: red;
+  font-weight: 500;
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>ORY - SPU final</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>ORY - SPU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- === Bloc gauche : DEVINETTE === -->
+    <div class="enigme-box">
+      <h1>DEVINETTE SECRÈTE </h1>
+
+      <div class="texte-enigme">
+        <p>1. Je suis remplie sans jamais être rassasiée.</p>
+        <p>2. Certains y flottent, d’autres y coulent.</p>
+        <p>3. Le soleil m’aime, mais je fuis quand il fait froid.</p>
+        <p>4. On me couvre parfois la nuit, comme un trésor qu’on protège.</p>
+        <p>5. Je fais des vagues… sans être la mer.</p>
+        <p><strong> LE MOT DE PASSE N'EST PAS PRÉCÉDÉ D'UN ARTICLE !</strong></p>
+      </div>
+
+      <img src="avion.jpg" alt="Photo souvenir" class="photo-enigme">
+
+      <div class="code-vide">
+        <p>_______</p>
+      </div>
+    </div>
+
+    <!-- === Bloc droit : CODE + VIDÉO === -->
+    <div class="bloc-code">
+      <h2>Entrer le code pour voir la vidéo</h2>
+      <input id="code" placeholder="Tape le code ici">
+      <button id="btn">Valider</button>
+      <p id="msg"></p>
+
+      <div id="player">
+        <iframe
+          id="videoFrame"
+          width="100%"
+          height="300"
+          frameborder="0"
+          allow="autoplay; encrypted-media; fullscreen"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- === JavaScript === -->
+  <script>
+    const CORRECT = "piscine";
+    const DRIVE_EMBED = "https://drive.google.com/file/d/17b8sbTiuwKoVDAOOcvyitLasxDIXh3H4/preview";
+
+    const btn = document.getElementById('btn');
+    const input = document.getElementById('code');
+    const msg = document.getElementById('msg');
+    const iframe = document.getElementById('videoFrame');
+
+    // au départ, la vidéo n'est pas chargée
+    iframe.src = "";
+
+    function tryOpen(code) {
+      if (code === CORRECT) {
+        iframe.src = DRIVE_EMBED;
+        msg.textContent = "";
+      } else {
+        msg.textContent = "Code incorrect — réessaye !";
+        iframe.src = ""; // efface la vidéo si mauvais code
+      }
+    }
+
+    btn.addEventListener("click", () => tryOpen(input.value.trim()));
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") tryOpen(input.value.trim());
+    });
+  </script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
